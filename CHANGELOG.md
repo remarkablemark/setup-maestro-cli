@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.28](https://github.com/remarkablemark/setup-maestro-cli/compare/v1.0.27...v1.0.28) (2026-11-28)
+
+
+### Build System
+
+* **deps:** bump maestro from 2.12.1 to 2.13.0 ([#360](https://github.com/remarkablemark/setup-maestro-cli/issues/360)) ([2caa6de](https://github.com/remarkablemark/setup-maestro-cli/commit/2caa6ded5b39348929332e087fe944a8d972c19d))
+
 ## [1.0.27](https://github.com/remarkablemark/setup-maestro-cli/compare/v1.0.26...v1.0.27) (2026-11-03)
 
 
