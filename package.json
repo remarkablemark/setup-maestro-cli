@@ -1,8 +1,6 @@
 {
   "name": "setup-maestro-cli",
   "version": "1.0.29",
-  "description": "Set up GitHub Actions with Maestro CLI",
-  "author": "Mark <mark@remarkablemark.org>",
   "main": "src/index.ts",
   "scripts": {
     "build": "ncc build --minify",
@@ -28,7 +26,7 @@
     "@eslint/js": "10.0.1",
     "@types/jest": "30.0.0",
     "@types/node": "26.6.12",
-    "@vercel/ncc": "0.45.0",
+    "@vercel/ncc": "0.45.1",
     "eslint": "10.17.0",
     "eslint-plugin-prettier": "5.5.7",
     "eslint-plugin-simple-import-sort": "14.0.0",
@@ -43,6 +41,5 @@
     "typescript": "6.0.3",
     "typescript-eslint": "8.75.0"
   },
-  "private": true,
-  "license": "MIT"
+  "private": true
 }
